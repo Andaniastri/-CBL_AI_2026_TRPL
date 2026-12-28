@@ -1,0 +1,1001 @@
+id_balita,jenis_kelamin,umur_bulan,berat_lahir_kg,panjang_lahir_cm,asi_eksklusif,berat_badan_kg,tinggi_badan_cm,status_stunting_tbu,status_gizi_bbtb,status_berat_bbu
+BLT-0001,Laki-laki,33,3.95,48.2,Ya,12.14,85.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0002,Perempuan,50,2.96,48.6,Ya,15.81,105.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0003,Perempuan,44,2.92,50.1,Ya,15.38,95.9,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0004,Perempuan,47,3.09,50.9,Ya,14.64,100.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0005,Perempuan,24,3.57,47.9,Ya,8.9,79.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0006,Perempuan,26,2.5,51.0,Ya,10.41,83.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0007,Laki-laki,4,2.91,47.0,Ya,4.53,58.4,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0008,Laki-laki,45,4.21,47.2,Ya,14.08,100.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0009,Perempuan,33,2.99,49.8,Ya,13.88,89.5,Normal,Berisiko Gizi Lebih,Risiko Berat Badan Lebih
+BLT-0010,Perempuan,52,3.46,48.6,Ya,15.15,108.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0011,Perempuan,59,1.73,46.4,Tidak,14.36,106.9,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0012,Perempuan,12,3.06,49.3,Ya,7.49,69.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0013,Laki-laki,29,2.74,49.8,Ya,11.17,83.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0014,Laki-laki,35,3.05,48.5,Ya,10.83,92.5,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0015,Laki-laki,47,3.0,49.3,Ya,15.33,102.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0016,Laki-laki,9,3.07,50.7,Tidak,6.17,61.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0017,Laki-laki,57,1.85,42.2,Ya,15.57,98.4,Severely Stunted,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0018,Laki-laki,59,1.78,44.1,Ya,15.08,106.4,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0019,Perempuan,44,3.74,49.7,Ya,14.08,101.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0020,Perempuan,42,2.48,44.8,Ya,10.56,85.6,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0021,Laki-laki,55,1.66,44.8,Tidak,15.29,103.3,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0022,Perempuan,53,3.0,50.8,Ya,14.76,110.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0023,Perempuan,15,2.05,46.0,Tidak,4.02,61.7,Stunted,Gizi Buruk,Berat Badan Kurang
+BLT-0024,Laki-laki,55,1.96,44.5,Tidak,13.37,102.5,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0025,Laki-laki,19,3.65,51.3,Ya,8.94,76.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0026,Laki-laki,52,2.07,45.4,Tidak,14.28,96.3,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0027,Laki-laki,27,3.16,53.3,Tidak,11.34,84.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0028,Perempuan,55,2.77,47.7,Ya,16.39,109.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0029,Laki-laki,44,3.57,47.3,Ya,14.44,99.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0030,Perempuan,28,2.9,51.5,Ya,10.69,82.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0031,Perempuan,2,2.64,48.2,Ya,4.01,55.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0032,Laki-laki,42,3.02,49.6,Ya,13.34,98.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0033,Perempuan,12,3.73,48.2,Ya,7.47,67.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0034,Laki-laki,31,3.54,50.9,Tidak,12.4,91.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0035,Perempuan,53,3.21,47.8,Ya,17.13,109.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0036,Perempuan,44,3.18,47.0,Ya,13.93,99.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0037,Laki-laki,56,2.06,43.8,Tidak,13.51,102.0,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0038,Perempuan,10,2.62,52.4,Ya,6.64,64.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0039,Laki-laki,35,3.11,47.0,Ya,12.3,94.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0040,Perempuan,26,2.66,49.0,Tidak,10.86,85.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0041,Laki-laki,17,3.07,48.3,Ya,8.88,70.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0042,Laki-laki,48,2.66,47.0,Ya,13.58,104.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0043,Perempuan,47,2.98,49.0,Ya,14.46,102.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0044,Laki-laki,24,1.89,45.0,Tidak,8.25,72.7,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0045,Perempuan,5,2.99,48.0,Ya,5.52,52.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0046,Perempuan,30,4.14,51.0,Ya,11.68,84.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0047,Laki-laki,28,3.71,47.8,Ya,11.99,83.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0048,Laki-laki,45,2.78,51.6,Ya,15.44,98.7,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0049,Perempuan,28,2.89,52.0,Ya,11.17,83.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0050,Perempuan,36,2.72,48.2,Ya,13.12,91.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0051,Laki-laki,50,3.74,47.0,Tidak,16.17,105.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0052,Laki-laki,26,2.93,48.8,Ya,10.65,80.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0053,Laki-laki,57,3.22,47.0,Ya,17.32,110.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0054,Perempuan,33,3.71,50.4,Ya,13.17,90.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0055,Laki-laki,30,2.31,44.8,Tidak,8.39,77.5,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0056,Laki-laki,27,2.1,45.4,Tidak,7.5,71.0,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0057,Laki-laki,31,3.26,48.8,Tidak,11.97,87.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0058,Perempuan,13,3.16,47.8,Ya,5.88,68.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0059,Perempuan,33,3.07,51.0,Ya,11.9,89.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0060,Laki-laki,22,2.57,48.1,Ya,8.41,78.4,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0061,Perempuan,41,2.44,47.5,Tidak,10.93,88.7,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0062,Perempuan,18,3.57,51.0,Ya,8.09,70.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0063,Perempuan,13,2.9,45.1,Tidak,3.67,61.2,Stunted,Gizi Buruk,Berat Badan Kurang
+BLT-0064,Perempuan,3,3.29,48.4,Ya,4.26,53.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0065,Perempuan,49,2.09,43.9,Tidak,14.3,96.1,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0066,Perempuan,30,3.37,48.7,Ya,11.56,87.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0067,Perempuan,45,3.21,48.2,Ya,14.37,100.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0068,Perempuan,11,2.83,49.3,Ya,5.33,64.7,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0069,Laki-laki,14,2.5,50.6,Ya,7.58,70.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0070,Laki-laki,6,3.13,48.5,Ya,4.46,63.2,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0071,Laki-laki,36,3.77,47.7,Ya,12.95,95.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0072,Perempuan,54,3.37,49.8,Tidak,17.4,109.0,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0073,Laki-laki,45,3.18,51.6,Ya,14.27,101.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0074,Perempuan,7,3.3,49.4,Ya,6.32,62.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0075,Perempuan,30,3.39,50.3,Ya,12.54,89.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0076,Laki-laki,3,3.05,48.7,Ya,3.11,52.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0077,Laki-laki,21,3.21,50.4,Ya,9.64,76.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0078,Laki-laki,13,2.83,48.2,Ya,6.48,69.5,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0079,Laki-laki,9,2.95,51.7,Tidak,6.93,59.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0080,Laki-laki,34,2.38,46.2,Tidak,9.89,84.4,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0081,Perempuan,26,3.8,50.0,Ya,11.12,82.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0082,Perempuan,3,2.5,43.3,Ya,2.5,47.0,Stunted,Gizi Kurang,Berat Badan Normal
+BLT-0083,Perempuan,45,3.13,48.9,Tidak,14.8,99.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0084,Laki-laki,19,2.34,45.7,Tidak,6.81,65.7,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0085,Perempuan,35,2.13,44.8,Tidak,10.25,80.8,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0086,Laki-laki,3,2.79,46.9,Tidak,2.5,46.3,Stunted,Gizi Kurang,Berat Badan Normal
+BLT-0087,Laki-laki,18,3.13,49.3,Ya,7.9,77.2,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0088,Perempuan,16,3.0,47.0,Ya,7.98,72.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0089,Laki-laki,45,2.78,48.4,Ya,13.73,99.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0090,Laki-laki,25,2.79,48.0,Tidak,10.63,78.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0091,Laki-laki,59,2.96,48.6,Ya,16.36,112.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0092,Perempuan,8,2.16,45.3,Tidak,3.17,47.2,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0093,Laki-laki,41,2.89,47.4,Tidak,12.25,88.0,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0094,Perempuan,47,2.7,49.9,Ya,14.17,103.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0095,Perempuan,14,2.21,42.5,Tidak,3.69,60.4,Stunted,Gizi Buruk,Berat Badan Kurang
+BLT-0096,Laki-laki,25,2.12,45.2,Tidak,6.48,70.7,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0097,Laki-laki,56,3.1,49.2,Ya,18.08,111.4,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0098,Perempuan,29,2.98,47.2,Ya,10.47,82.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0099,Perempuan,15,2.5,48.5,Ya,6.79,66.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0100,Laki-laki,54,3.14,49.2,Ya,16.4,110.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0101,Perempuan,16,3.7,47.0,Ya,9.17,74.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0102,Laki-laki,53,2.04,47.1,Tidak,14.81,95.4,Severely Stunted,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0103,Laki-laki,34,2.91,49.9,Ya,13.16,89.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0104,Laki-laki,41,3.31,48.3,Ya,13.44,95.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0105,Laki-laki,16,2.45,44.8,Tidak,5.33,56.1,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0106,Laki-laki,44,3.61,49.9,Tidak,14.8,100.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0107,Laki-laki,41,1.99,45.2,Ya,11.09,90.8,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0108,Perempuan,17,3.42,49.9,Ya,8.79,70.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0109,Perempuan,17,3.42,48.2,Tidak,8.58,71.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0110,Laki-laki,40,2.56,50.8,Ya,12.38,97.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0111,Laki-laki,53,2.91,52.2,Tidak,15.27,108.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0112,Laki-laki,59,2.92,51.2,Ya,15.95,111.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0113,Perempuan,28,3.03,50.6,Ya,10.04,86.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0114,Perempuan,1,2.6,47.3,Ya,2.51,52.2,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0115,Laki-laki,17,3.48,48.8,Tidak,9.19,73.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0116,Laki-laki,56,3.62,50.5,Ya,17.04,110.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0117,Laki-laki,8,3.73,50.9,Ya,5.0,59.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0118,Laki-laki,54,3.24,47.9,Ya,15.9,108.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0119,Perempuan,27,3.63,48.4,Ya,10.87,86.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0120,Laki-laki,31,3.27,47.9,Ya,11.2,84.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0121,Perempuan,34,3.57,51.6,Ya,12.07,91.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0122,Laki-laki,5,3.05,48.9,Ya,6.03,57.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0123,Perempuan,53,2.86,49.5,Ya,17.61,108.2,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0124,Perempuan,25,3.04,50.0,Ya,10.73,84.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0125,Laki-laki,19,3.66,49.8,Ya,10.03,72.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0126,Laki-laki,20,2.9,42.7,Tidak,7.93,68.5,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0127,Perempuan,5,3.82,52.0,Ya,6.2,57.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0128,Laki-laki,13,4.29,49.5,Tidak,7.37,68.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0129,Perempuan,54,3.19,48.1,Ya,14.86,109.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0130,Laki-laki,28,2.51,44.6,Tidak,7.87,70.1,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0131,Perempuan,49,2.35,45.1,Tidak,12.3,96.1,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0132,Laki-laki,43,3.85,47.6,Ya,15.06,97.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0133,Laki-laki,14,3.65,51.0,Ya,8.38,66.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0134,Perempuan,53,2.6,48.2,Tidak,12.87,100.4,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0135,Laki-laki,55,2.71,48.6,Ya,16.47,108.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0136,Perempuan,47,3.3,47.2,Ya,15.25,101.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0137,Laki-laki,50,2.59,50.9,Ya,15.82,110.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0138,Laki-laki,6,3.53,48.1,Ya,6.52,56.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0139,Laki-laki,21,3.12,48.5,Ya,9.06,78.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0140,Perempuan,21,3.17,49.0,Ya,9.34,80.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0141,Laki-laki,34,3.63,50.1,Tidak,12.67,92.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0142,Laki-laki,24,3.69,49.3,Ya,9.19,82.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0143,Laki-laki,9,2.41,43.1,Tidak,3.9,57.6,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0144,Laki-laki,13,2.96,49.5,Ya,6.44,66.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0145,Perempuan,7,3.08,49.6,Tidak,5.92,61.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0146,Laki-laki,16,3.51,49.6,Tidak,8.86,71.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0147,Laki-laki,29,2.86,49.3,Tidak,10.69,85.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0148,Perempuan,9,3.01,47.0,Ya,5.5,61.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0149,Laki-laki,32,3.14,48.3,Ya,10.47,87.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0150,Laki-laki,4,3.13,48.5,Tidak,4.67,56.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0151,Perempuan,57,3.09,51.0,Ya,16.9,114.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0152,Perempuan,21,2.9,44.8,Tidak,5.78,71.2,Normal,Gizi Buruk,Berat Badan Kurang
+BLT-0153,Perempuan,53,3.18,51.8,Ya,16.25,112.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0154,Perempuan,46,2.58,42.7,Tidak,11.5,93.1,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0155,Laki-laki,43,3.41,50.9,Ya,12.92,96.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0156,Perempuan,2,3.34,50.2,Ya,2.5,53.4,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0157,Perempuan,45,3.59,47.6,Ya,14.03,99.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0158,Laki-laki,21,2.51,45.8,Ya,6.55,69.4,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0159,Perempuan,57,3.39,51.4,Ya,17.12,113.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0160,Perempuan,42,3.44,47.9,Ya,14.62,98.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0161,Laki-laki,3,1.6,43.9,Tidak,2.5,45.5,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0162,Laki-laki,32,3.06,50.5,Ya,10.8,90.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0163,Perempuan,52,2.65,44.1,Tidak,12.52,103.0,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0164,Perempuan,8,2.32,46.8,Ya,3.25,53.4,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0165,Perempuan,42,3.25,47.8,Ya,14.54,102.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0166,Perempuan,10,2.87,47.7,Tidak,3.05,59.6,Normal,Gizi Buruk,Berat Badan Kurang
+BLT-0167,Perempuan,39,3.59,47.0,Ya,12.96,96.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0168,Laki-laki,33,3.37,47.8,Ya,12.31,90.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0169,Perempuan,45,3.01,47.9,Ya,13.27,101.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0170,Laki-laki,19,3.46,48.5,Ya,8.69,74.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0171,Laki-laki,29,3.74,50.3,Ya,9.86,83.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0172,Laki-laki,41,3.0,54.0,Ya,14.12,94.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0173,Laki-laki,24,2.5,51.6,Ya,10.46,81.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0174,Laki-laki,14,3.49,47.4,Tidak,6.84,69.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0175,Perempuan,39,2.79,50.5,Ya,14.53,93.8,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0176,Laki-laki,35,3.48,50.4,Tidak,11.77,87.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0177,Perempuan,25,3.16,49.7,Ya,9.66,79.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0178,Perempuan,11,2.64,47.0,Ya,4.99,64.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0179,Perempuan,6,1.92,44.5,Tidak,2.5,52.7,Stunted,Gizi Buruk,Berat Badan Kurang
+BLT-0180,Perempuan,11,3.36,49.3,Tidak,5.59,60.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0181,Perempuan,20,2.69,47.7,Tidak,6.09,65.4,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0182,Laki-laki,30,3.54,48.6,Ya,11.68,89.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0183,Perempuan,29,3.51,50.0,Ya,9.93,83.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0184,Laki-laki,51,2.69,50.1,Ya,16.34,106.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0185,Perempuan,14,2.03,46.2,Tidak,4.51,61.7,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0186,Perempuan,15,3.77,51.4,Tidak,7.4,72.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0187,Perempuan,43,2.2,44.8,Ya,12.05,93.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0188,Laki-laki,37,2.81,49.3,Ya,13.39,94.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0189,Laki-laki,47,3.3,48.7,Ya,14.41,103.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0190,Perempuan,28,2.87,48.9,Ya,11.78,81.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0191,Perempuan,8,3.38,49.1,Ya,6.0,60.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0192,Laki-laki,44,2.48,47.4,Ya,13.33,88.9,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0193,Perempuan,40,3.34,49.3,Tidak,11.9,96.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0194,Perempuan,17,3.49,50.1,Ya,8.61,72.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0195,Laki-laki,5,2.18,48.5,Tidak,2.5,52.2,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0196,Perempuan,5,3.48,47.0,Ya,5.02,58.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0197,Laki-laki,15,2.86,47.4,Ya,7.36,69.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0198,Perempuan,58,2.91,49.5,Ya,17.42,108.2,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0199,Laki-laki,47,3.7,47.0,Ya,14.2,101.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0200,Laki-laki,50,3.33,47.6,Tidak,16.77,106.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0201,Laki-laki,51,3.13,48.3,Ya,15.59,105.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0202,Laki-laki,14,3.35,49.0,Ya,7.13,68.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0203,Laki-laki,13,2.82,49.0,Ya,8.11,66.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0204,Perempuan,5,3.43,48.6,Ya,5.27,58.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0205,Perempuan,21,3.44,49.0,Ya,8.91,75.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0206,Laki-laki,49,1.79,46.5,Tidak,12.57,97.7,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0207,Perempuan,45,3.3,50.0,Ya,14.9,99.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0208,Perempuan,9,2.55,48.2,Ya,5.59,59.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0209,Perempuan,35,1.94,45.3,Tidak,9.35,86.8,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0210,Laki-laki,39,3.0,48.1,Tidak,12.89,95.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0211,Perempuan,42,3.12,47.0,Tidak,13.03,96.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0212,Laki-laki,35,3.34,50.7,Ya,11.49,93.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0213,Laki-laki,17,2.94,49.9,Tidak,8.96,71.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0214,Laki-laki,9,3.04,50.5,Ya,6.32,64.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0215,Perempuan,52,3.04,49.3,Ya,16.18,106.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0216,Laki-laki,40,2.16,45.3,Ya,10.62,91.4,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0217,Laki-laki,47,3.45,50.2,Ya,15.01,102.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0218,Laki-laki,52,2.88,49.3,Tidak,17.64,110.9,Normal,Berisiko Gizi Lebih,Risiko Berat Badan Lebih
+BLT-0219,Laki-laki,9,3.84,47.2,Tidak,7.39,63.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0220,Laki-laki,56,3.42,47.3,Ya,18.89,113.6,Normal,Berisiko Gizi Lebih,Risiko Berat Badan Lebih
+BLT-0221,Perempuan,14,3.32,48.3,Tidak,6.68,65.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0222,Perempuan,7,3.86,48.6,Ya,6.11,60.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0223,Laki-laki,35,3.11,48.7,Ya,12.97,94.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0224,Perempuan,41,2.9,46.9,Tidak,10.69,86.3,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0225,Perempuan,22,3.67,48.3,Ya,10.38,84.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0226,Laki-laki,35,3.18,47.8,Ya,12.57,95.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0227,Laki-laki,2,2.89,49.6,Ya,3.2,54.9,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0228,Laki-laki,11,1.6,44.5,Tidak,4.21,61.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0229,Laki-laki,52,2.47,46.7,Tidak,13.49,97.4,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0230,Perempuan,46,3.6,50.7,Ya,16.05,102.1,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0231,Laki-laki,54,2.87,49.2,Ya,16.07,111.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0232,Perempuan,47,3.39,51.2,Ya,14.27,104.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0233,Laki-laki,48,1.99,43.5,Tidak,14.13,95.7,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0234,Perempuan,27,2.82,49.0,Ya,10.0,86.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0235,Perempuan,50,3.02,49.7,Ya,14.28,107.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0236,Perempuan,31,3.81,49.8,Ya,11.22,86.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0237,Perempuan,29,3.15,50.5,Ya,12.29,87.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0238,Perempuan,18,2.29,44.7,Tidak,6.27,66.8,Stunted,Gizi Kurang,Berat Badan Normal
+BLT-0239,Laki-laki,7,4.24,51.5,Ya,5.17,60.7,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0240,Perempuan,10,2.5,47.8,Ya,4.86,65.7,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0241,Perempuan,13,2.67,47.8,Ya,7.34,66.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0242,Perempuan,29,3.57,49.0,Ya,9.82,89.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0243,Laki-laki,18,3.46,48.8,Ya,8.01,73.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0244,Perempuan,46,3.86,47.4,Ya,14.59,102.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0245,Perempuan,3,2.36,47.4,Tidak,2.82,51.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0246,Laki-laki,43,1.78,46.3,Tidak,10.87,87.7,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0247,Laki-laki,53,3.92,51.3,Ya,15.97,110.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0248,Laki-laki,12,3.83,49.3,Ya,7.05,65.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0249,Laki-laki,33,3.12,47.9,Ya,11.62,90.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0250,Laki-laki,15,3.41,49.8,Ya,8.17,69.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0251,Laki-laki,44,3.04,50.9,Ya,13.9,99.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0252,Laki-laki,53,2.54,47.7,Tidak,14.33,98.9,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0253,Perempuan,5,2.95,49.3,Ya,4.13,58.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0254,Perempuan,2,3.53,47.0,Ya,3.33,54.4,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0255,Perempuan,57,2.3,43.0,Tidak,14.42,108.4,Normal,Gizi Baik,Berat Badan Kurang
+BLT-0256,Perempuan,48,3.28,48.3,Ya,14.53,106.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0257,Laki-laki,39,3.42,48.4,Ya,14.64,98.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0258,Laki-laki,28,2.97,49.7,Ya,10.87,87.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0259,Perempuan,58,3.44,49.8,Ya,16.95,113.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0260,Laki-laki,54,3.4,49.0,Ya,17.01,109.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0261,Laki-laki,42,1.94,45.4,Tidak,11.48,90.2,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0262,Perempuan,41,3.17,50.6,Tidak,13.02,98.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0263,Laki-laki,15,3.51,48.1,Ya,8.85,68.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0264,Perempuan,10,2.71,48.6,Ya,6.47,63.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0265,Perempuan,28,3.65,49.4,Ya,9.65,86.6,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0266,Perempuan,24,2.9,46.5,Tidak,6.44,73.1,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0267,Perempuan,24,3.04,49.3,Ya,10.97,79.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0268,Laki-laki,3,3.54,49.8,Ya,3.07,56.7,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0269,Laki-laki,16,3.87,47.0,Ya,7.18,71.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0270,Perempuan,23,3.33,49.0,Ya,10.59,80.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0271,Perempuan,13,4.29,49.7,Ya,7.87,66.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0272,Laki-laki,58,3.54,49.3,Ya,16.84,113.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0273,Laki-laki,9,2.57,49.3,Ya,7.03,63.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0274,Laki-laki,58,3.2,49.9,Ya,17.96,114.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0275,Perempuan,43,3.42,49.5,Ya,13.54,99.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0276,Laki-laki,9,3.38,47.0,Ya,5.9,63.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0277,Perempuan,11,3.32,50.4,Ya,7.63,66.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0278,Laki-laki,31,3.87,49.4,Ya,11.47,84.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0279,Perempuan,37,3.33,48.6,Ya,13.29,93.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0280,Laki-laki,10,3.33,49.6,Tidak,5.66,65.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0281,Laki-laki,3,2.16,46.1,Tidak,2.5,45.7,Stunted,Gizi Kurang,Berat Badan Normal
+BLT-0282,Perempuan,51,3.54,47.8,Tidak,15.54,105.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0283,Laki-laki,5,2.96,49.1,Ya,6.06,56.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0284,Perempuan,20,3.01,51.3,Tidak,7.83,72.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0285,Laki-laki,17,3.37,47.0,Ya,6.71,75.8,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0286,Laki-laki,46,3.76,49.5,Tidak,14.32,105.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0287,Perempuan,51,3.73,49.8,Ya,16.34,108.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0288,Laki-laki,30,3.55,50.7,Ya,12.75,84.8,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0289,Laki-laki,44,3.33,49.7,Ya,14.48,100.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0290,Perempuan,49,3.39,49.1,Ya,14.57,105.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0291,Laki-laki,29,2.35,44.4,Tidak,8.35,76.2,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0292,Perempuan,49,2.11,44.9,Tidak,14.91,100.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0293,Laki-laki,42,3.19,48.8,Ya,13.44,96.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0294,Laki-laki,59,3.46,48.9,Ya,17.21,113.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0295,Laki-laki,45,3.05,47.2,Ya,15.11,100.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0296,Laki-laki,9,2.73,41.2,Tidak,2.5,57.2,Normal,Gizi Buruk,Berat Badan Kurang
+BLT-0297,Laki-laki,44,2.55,43.5,Tidak,12.87,93.1,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0298,Laki-laki,40,2.96,50.7,Ya,13.81,96.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0299,Laki-laki,20,2.99,50.6,Ya,8.73,75.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0300,Perempuan,3,3.65,51.9,Ya,5.3,52.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0301,Perempuan,40,3.0,50.0,Ya,13.14,95.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0302,Laki-laki,22,3.02,49.4,Ya,9.3,80.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0303,Laki-laki,30,3.09,50.0,Ya,12.2,85.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0304,Perempuan,28,3.01,49.9,Ya,12.11,85.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0305,Perempuan,53,3.16,50.0,Tidak,15.95,108.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0306,Perempuan,50,3.6,47.4,Ya,16.34,102.8,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0307,Perempuan,39,3.24,51.0,Ya,12.61,98.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0308,Laki-laki,40,2.01,45.6,Tidak,9.89,89.0,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0309,Perempuan,50,2.8,47.9,Tidak,15.33,106.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0310,Perempuan,40,3.07,48.7,Ya,13.35,100.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0311,Laki-laki,55,3.54,50.0,Tidak,17.81,111.6,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0312,Laki-laki,54,3.02,47.0,Ya,15.62,105.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0313,Laki-laki,37,3.25,47.5,Tidak,14.16,90.7,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0314,Perempuan,55,3.07,48.5,Ya,17.19,111.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0315,Laki-laki,34,3.73,47.9,Ya,11.17,92.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0316,Perempuan,14,2.96,51.8,Ya,8.34,69.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0317,Laki-laki,58,3.03,49.6,Ya,16.39,113.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0318,Laki-laki,25,2.99,47.4,Ya,11.19,81.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0319,Perempuan,6,3.78,49.4,Ya,5.79,58.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0320,Perempuan,17,3.22,51.5,Ya,8.6,73.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0321,Laki-laki,32,4.15,47.4,Ya,10.8,92.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0322,Laki-laki,26,3.22,48.4,Ya,9.67,80.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0323,Laki-laki,21,3.03,50.3,Ya,10.42,77.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0324,Laki-laki,24,2.6,47.8,Ya,10.31,80.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0325,Perempuan,41,2.46,46.1,Ya,10.47,87.7,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0326,Perempuan,56,2.99,50.1,Ya,17.81,114.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0327,Perempuan,36,2.79,50.1,Ya,12.0,88.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0328,Laki-laki,30,3.58,50.1,Ya,11.65,86.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0329,Laki-laki,57,2.96,50.9,Ya,17.11,111.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0330,Laki-laki,17,2.5,50.4,Ya,9.43,74.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0331,Laki-laki,30,2.97,50.0,Ya,11.49,87.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0332,Laki-laki,59,3.44,49.1,Ya,18.45,109.9,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0333,Laki-laki,52,3.16,48.8,Tidak,15.74,110.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0334,Laki-laki,52,2.3,42.0,Tidak,14.56,99.5,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0335,Perempuan,51,4.22,47.2,Ya,16.61,101.9,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0336,Perempuan,27,3.28,48.0,Ya,11.48,80.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0337,Laki-laki,35,2.24,44.0,Ya,9.51,86.1,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0338,Perempuan,15,3.56,48.1,Ya,7.23,74.3,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0339,Laki-laki,17,3.52,50.2,Ya,9.59,72.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0340,Perempuan,1,3.19,50.2,Ya,3.68,53.2,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0341,Perempuan,44,3.66,52.7,Ya,15.88,102.2,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0342,Laki-laki,50,3.25,49.6,Ya,14.32,105.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0343,Laki-laki,28,3.04,47.1,Ya,10.95,85.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0344,Laki-laki,25,2.76,42.2,Tidak,6.16,70.0,Severely Stunted,Gizi Kurang,Berat Badan Sangat Kurang
+BLT-0345,Perempuan,46,4.15,49.9,Ya,13.1,100.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0346,Perempuan,42,2.24,44.0,Tidak,10.69,89.6,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0347,Laki-laki,10,3.25,49.2,Ya,5.79,61.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0348,Perempuan,14,2.26,47.0,Tidak,4.11,58.8,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0349,Perempuan,10,2.79,48.5,Ya,5.19,51.5,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0350,Laki-laki,54,2.48,46.4,Tidak,14.04,103.3,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0351,Laki-laki,17,3.08,50.2,Ya,8.31,72.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0352,Laki-laki,44,3.26,47.9,Ya,14.36,99.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0353,Perempuan,33,2.5,50.6,Ya,10.96,86.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0354,Laki-laki,28,3.19,49.7,Ya,11.27,81.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0355,Laki-laki,36,3.18,49.8,Ya,12.61,91.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0356,Laki-laki,33,2.25,46.2,Tidak,10.29,80.2,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0357,Laki-laki,49,3.21,48.8,Ya,16.17,107.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0358,Laki-laki,17,2.97,51.1,Ya,8.07,70.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0359,Laki-laki,14,2.58,51.2,Ya,7.24,69.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0360,Laki-laki,41,3.18,49.4,Ya,13.71,99.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0361,Laki-laki,48,3.39,50.1,Ya,15.25,106.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0362,Perempuan,34,3.72,48.5,Ya,11.75,90.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0363,Laki-laki,53,3.19,47.0,Ya,15.84,105.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0364,Perempuan,5,3.94,49.7,Ya,4.01,56.6,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0365,Perempuan,23,3.02,50.3,Ya,8.83,78.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0366,Perempuan,18,3.12,49.1,Ya,9.33,72.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0367,Perempuan,42,3.24,50.7,Tidak,15.78,98.1,Normal,Berisiko Gizi Lebih,Risiko Berat Badan Lebih
+BLT-0368,Laki-laki,12,3.16,48.0,Ya,6.46,67.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0369,Perempuan,16,2.65,49.4,Ya,7.32,73.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0370,Perempuan,25,3.45,49.2,Ya,10.58,79.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0371,Laki-laki,49,2.92,49.9,Ya,13.98,105.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0372,Perempuan,49,3.18,47.8,Tidak,15.78,106.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0373,Laki-laki,55,2.46,43.5,Ya,14.01,101.9,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0374,Perempuan,20,3.32,49.8,Ya,9.16,75.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0375,Laki-laki,51,2.89,48.5,Ya,15.76,107.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0376,Laki-laki,37,2.97,47.2,Tidak,11.8,92.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0377,Laki-laki,27,3.45,48.9,Ya,11.18,83.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0378,Perempuan,20,2.78,50.8,Ya,9.25,74.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0379,Perempuan,34,3.68,50.1,Ya,12.54,92.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0380,Perempuan,8,2.18,42.3,Tidak,4.17,55.2,Stunted,Gizi Kurang,Berat Badan Normal
+BLT-0381,Laki-laki,17,3.16,49.3,Ya,9.82,72.2,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0382,Laki-laki,17,3.32,49.0,Ya,9.15,72.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0383,Laki-laki,55,3.07,50.3,Tidak,17.84,108.1,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0384,Laki-laki,11,3.42,48.8,Ya,5.8,65.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0385,Laki-laki,16,3.46,51.2,Ya,7.59,70.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0386,Perempuan,3,2.5,49.6,Ya,5.05,53.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0387,Laki-laki,53,1.95,45.9,Ya,13.52,98.6,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0388,Perempuan,5,3.31,49.2,Ya,3.85,60.0,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0389,Laki-laki,56,3.01,47.0,Ya,17.14,109.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0390,Laki-laki,34,3.18,50.9,Ya,12.73,91.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0391,Perempuan,17,3.7,49.4,Ya,8.84,71.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0392,Perempuan,14,3.0,52.2,Ya,7.56,69.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0393,Laki-laki,44,2.55,50.3,Ya,14.54,99.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0394,Laki-laki,32,3.68,49.2,Ya,11.99,87.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0395,Perempuan,18,3.34,48.0,Ya,8.23,76.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0396,Perempuan,20,1.7,47.1,Ya,6.24,66.6,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0397,Laki-laki,29,2.6,45.0,Ya,9.26,77.5,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0398,Perempuan,50,4.08,50.6,Ya,17.09,106.2,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0399,Laki-laki,21,3.18,49.4,Tidak,10.34,78.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0400,Laki-laki,46,3.36,49.4,Ya,15.49,102.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0401,Perempuan,50,3.55,50.6,Ya,15.04,107.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0402,Perempuan,28,3.18,47.0,Ya,9.82,84.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0403,Perempuan,12,3.47,48.5,Ya,7.05,65.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0404,Perempuan,22,3.16,51.5,Ya,9.76,77.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0405,Perempuan,25,3.26,47.0,Tidak,9.18,78.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0406,Laki-laki,41,2.97,49.4,Ya,13.3,97.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0407,Perempuan,10,2.09,44.5,Ya,3.74,54.4,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0408,Laki-laki,51,2.92,49.2,Tidak,15.93,105.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0409,Perempuan,20,2.47,44.0,Tidak,5.69,65.2,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0410,Perempuan,32,2.87,48.4,Tidak,10.55,88.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0411,Perempuan,11,3.15,48.4,Ya,5.73,67.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0412,Laki-laki,9,3.89,48.1,Ya,3.24,61.2,Normal,Gizi Buruk,Berat Badan Kurang
+BLT-0413,Laki-laki,29,3.07,51.6,Ya,10.29,85.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0414,Perempuan,13,3.16,47.2,Ya,8.84,70.7,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0415,Perempuan,30,3.01,48.4,Ya,12.3,83.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0416,Laki-laki,27,3.11,49.5,Ya,10.53,81.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0417,Perempuan,21,2.94,47.0,Ya,10.28,79.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0418,Perempuan,4,2.9,49.6,Tidak,5.03,52.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0419,Laki-laki,9,3.32,48.5,Ya,6.75,62.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0420,Laki-laki,2,2.18,48.5,Tidak,2.5,45.0,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0421,Laki-laki,32,2.27,45.7,Tidak,9.34,79.9,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0422,Perempuan,13,2.81,49.6,Ya,7.16,65.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0423,Laki-laki,23,2.74,45.8,Ya,7.84,70.8,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0424,Laki-laki,48,2.87,49.5,Ya,15.15,103.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0425,Laki-laki,20,2.83,49.8,Ya,7.92,78.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0426,Laki-laki,17,2.81,49.7,Ya,8.06,74.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0427,Perempuan,14,2.16,45.6,Ya,4.74,60.9,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0428,Perempuan,7,2.99,50.8,Ya,6.65,61.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0429,Perempuan,59,2.9,47.0,Tidak,15.48,102.0,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0430,Perempuan,28,3.68,49.5,Ya,11.03,83.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0431,Laki-laki,24,2.39,48.3,Tidak,6.11,68.3,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0432,Perempuan,4,3.18,49.7,Tidak,5.13,57.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0433,Laki-laki,30,3.22,47.7,Ya,11.64,87.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0434,Laki-laki,50,3.0,50.0,Ya,14.29,104.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0435,Laki-laki,55,3.15,48.0,Ya,17.07,109.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0436,Perempuan,39,3.15,49.1,Ya,12.1,92.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0437,Perempuan,17,2.61,45.8,Tidak,6.12,65.3,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0438,Perempuan,11,3.22,49.0,Ya,6.45,63.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0439,Laki-laki,10,2.49,44.5,Tidak,3.6,54.0,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0440,Laki-laki,31,2.62,45.4,Tidak,9.88,77.8,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0441,Perempuan,2,2.66,47.5,Ya,4.88,54.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0442,Perempuan,45,3.12,47.0,Ya,14.04,101.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0443,Laki-laki,4,3.48,49.7,Tidak,3.69,53.5,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0444,Laki-laki,2,2.71,45.1,Tidak,2.5,45.4,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0445,Perempuan,50,3.1,47.8,Ya,16.1,105.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0446,Perempuan,16,3.44,49.1,Tidak,8.53,71.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0447,Perempuan,28,2.81,49.6,Ya,11.52,86.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0448,Laki-laki,1,3.59,47.9,Ya,3.65,52.3,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0449,Perempuan,49,3.19,51.8,Ya,13.81,104.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0450,Laki-laki,23,3.44,48.0,Ya,8.85,80.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0451,Laki-laki,43,2.68,43.4,Ya,10.21,89.0,Severely Stunted,Gizi Kurang,Berat Badan Sangat Kurang
+BLT-0452,Perempuan,33,3.01,47.5,Ya,12.53,85.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0453,Laki-laki,12,3.09,49.3,Ya,6.79,66.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0454,Perempuan,47,2.93,48.3,Ya,15.24,100.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0455,Perempuan,17,3.43,49.6,Tidak,6.62,69.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0456,Laki-laki,33,3.13,47.6,Ya,11.36,87.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0457,Laki-laki,39,3.28,50.7,Ya,13.46,99.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0458,Laki-laki,25,2.77,48.2,Ya,9.51,79.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0459,Laki-laki,36,3.43,47.8,Ya,12.62,92.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0460,Laki-laki,2,3.35,48.7,Ya,3.8,54.9,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0461,Laki-laki,42,2.7,47.5,Tidak,11.73,90.0,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0462,Laki-laki,51,3.14,48.6,Tidak,17.04,109.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0463,Laki-laki,20,3.08,49.4,Ya,8.32,75.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0464,Laki-laki,7,3.31,51.4,Ya,6.48,58.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0465,Laki-laki,29,1.79,43.9,Tidak,8.47,78.4,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0466,Perempuan,7,3.45,47.0,Ya,4.5,60.4,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0467,Perempuan,46,1.97,48.5,Ya,12.87,94.0,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0468,Laki-laki,53,2.91,48.3,Ya,15.26,110.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0469,Perempuan,2,3.57,50.6,Ya,3.16,51.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0470,Perempuan,15,2.96,50.3,Ya,6.43,68.4,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0471,Perempuan,22,2.71,49.1,Ya,10.4,76.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0472,Laki-laki,55,3.47,49.0,Ya,16.21,109.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0473,Perempuan,28,2.7,43.7,Tidak,7.86,79.5,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0474,Perempuan,37,3.28,47.0,Ya,12.14,91.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0475,Perempuan,13,3.65,50.5,Ya,8.22,71.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0476,Laki-laki,23,3.19,49.3,Ya,10.52,79.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0477,Laki-laki,26,2.73,53.6,Ya,10.84,79.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0478,Perempuan,14,2.55,48.3,Ya,8.49,69.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0479,Laki-laki,21,3.27,48.1,Ya,9.63,75.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0480,Laki-laki,10,2.57,43.7,Tidak,2.57,57.4,Stunted,Gizi Buruk,Berat Badan Sangat Kurang
+BLT-0481,Perempuan,7,2.96,50.7,Ya,4.56,59.7,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0482,Perempuan,3,3.46,50.2,Ya,5.17,53.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0483,Laki-laki,19,3.94,49.0,Ya,8.99,75.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0484,Laki-laki,47,3.48,50.9,Ya,13.96,98.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0485,Laki-laki,35,3.33,48.4,Ya,12.49,95.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0486,Perempuan,41,2.62,50.0,Tidak,13.46,98.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0487,Laki-laki,59,3.86,49.2,Ya,17.07,113.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0488,Perempuan,31,2.81,47.4,Ya,7.44,75.1,Severely Stunted,Gizi Kurang,Berat Badan Sangat Kurang
+BLT-0489,Laki-laki,40,3.34,51.2,Ya,12.17,96.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0490,Laki-laki,2,3.56,49.9,Ya,3.39,51.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0491,Perempuan,19,2.5,50.6,Ya,8.54,77.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0492,Laki-laki,6,3.66,50.5,Ya,6.21,59.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0493,Perempuan,41,3.01,47.3,Ya,14.5,97.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0494,Laki-laki,13,3.05,48.7,Ya,7.64,69.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0495,Laki-laki,55,3.52,51.3,Ya,17.34,108.8,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0496,Perempuan,6,3.5,50.1,Tidak,4.21,58.3,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0497,Laki-laki,29,2.8,47.3,Tidak,7.71,79.3,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0498,Laki-laki,12,2.57,48.0,Ya,4.32,55.2,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0499,Perempuan,4,2.76,46.4,Ya,3.67,47.0,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0500,Perempuan,45,3.13,49.7,Ya,13.39,101.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0501,Laki-laki,35,3.32,48.0,Ya,12.94,92.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0502,Perempuan,57,2.98,49.3,Ya,18.4,113.8,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0503,Laki-laki,44,3.66,47.4,Ya,13.52,100.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0504,Perempuan,54,3.15,49.9,Ya,15.97,109.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0505,Laki-laki,7,3.08,47.0,Ya,6.21,59.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0506,Laki-laki,8,3.54,48.7,Ya,6.09,59.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0507,Perempuan,49,3.68,49.3,Ya,16.56,103.8,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0508,Perempuan,43,3.51,51.3,Ya,14.19,98.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0509,Perempuan,16,3.1,53.2,Ya,8.31,71.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0510,Laki-laki,22,2.89,47.4,Ya,9.09,77.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0511,Laki-laki,31,2.9,44.0,Ya,8.68,82.0,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0512,Perempuan,50,2.55,47.4,Ya,16.7,106.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0513,Laki-laki,54,3.33,48.2,Tidak,17.99,106.9,Normal,Gizi Lebih,Risiko Berat Badan Lebih
+BLT-0514,Perempuan,40,3.35,47.6,Tidak,13.01,96.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0515,Perempuan,30,3.61,47.6,Ya,11.74,87.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0516,Laki-laki,3,2.5,51.3,Ya,4.65,55.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0517,Perempuan,54,3.7,47.5,Ya,16.59,109.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0518,Perempuan,25,2.87,50.6,Ya,11.86,80.3,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0519,Laki-laki,53,3.27,48.7,Ya,16.01,103.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0520,Laki-laki,28,2.06,48.1,Tidak,7.98,73.7,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0521,Laki-laki,28,2.76,44.1,Tidak,7.53,73.6,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0522,Perempuan,3,3.57,48.0,Ya,4.37,54.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0523,Laki-laki,40,3.12,51.0,Ya,13.96,98.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0524,Laki-laki,15,3.22,49.6,Tidak,7.83,69.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0525,Perempuan,54,4.04,49.6,Ya,17.36,109.6,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0526,Perempuan,56,2.48,47.6,Ya,15.71,103.5,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0527,Laki-laki,36,3.5,49.4,Ya,12.76,88.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0528,Laki-laki,35,3.6,49.4,Ya,13.28,88.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0529,Laki-laki,51,3.39,49.3,Ya,15.45,107.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0530,Perempuan,21,3.13,48.9,Ya,9.62,78.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0531,Perempuan,59,3.92,50.2,Ya,17.51,114.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0532,Laki-laki,26,2.25,46.1,Tidak,7.94,77.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0533,Laki-laki,53,3.25,48.4,Tidak,14.69,107.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0534,Perempuan,40,3.35,50.4,Ya,13.69,99.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0535,Laki-laki,25,2.5,47.0,Ya,11.0,77.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0536,Perempuan,52,3.42,48.8,Tidak,16.64,106.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0537,Perempuan,49,3.42,47.0,Ya,15.31,105.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0538,Perempuan,24,2.6,48.2,Tidak,6.3,71.7,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0539,Perempuan,56,3.29,47.0,Tidak,16.83,108.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0540,Perempuan,54,2.5,52.1,Ya,16.0,107.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0541,Laki-laki,35,3.34,47.0,Tidak,13.81,93.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0542,Perempuan,32,3.37,47.7,Ya,11.46,87.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0543,Perempuan,55,3.85,47.0,Ya,16.29,109.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0544,Laki-laki,24,2.67,45.3,Ya,6.72,70.7,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0545,Laki-laki,22,2.81,52.1,Ya,9.43,80.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0546,Perempuan,13,3.1,49.9,Ya,5.87,66.5,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0547,Perempuan,2,2.83,51.1,Ya,6.13,54.4,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0548,Perempuan,10,3.44,49.0,Ya,6.24,65.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0549,Laki-laki,54,2.78,47.0,Ya,15.09,108.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0550,Perempuan,11,1.96,42.5,Tidak,3.59,54.1,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0551,Laki-laki,13,2.06,47.0,Tidak,4.9,60.3,Stunted,Gizi Kurang,Berat Badan Normal
+BLT-0552,Laki-laki,26,3.35,49.2,Tidak,11.35,79.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0553,Perempuan,12,3.31,47.3,Ya,7.73,69.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0554,Laki-laki,27,3.66,51.2,Tidak,9.62,83.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0555,Laki-laki,32,3.53,51.0,Ya,12.64,85.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0556,Laki-laki,7,2.8,47.8,Ya,5.84,60.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0557,Perempuan,5,3.57,47.4,Ya,5.92,55.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0558,Perempuan,36,2.5,50.0,Ya,11.86,91.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0559,Perempuan,43,2.17,46.5,Tidak,11.45,86.5,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0560,Perempuan,44,3.8,47.2,Ya,14.06,99.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0561,Laki-laki,42,3.3,49.5,Ya,15.12,97.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0562,Perempuan,13,3.28,50.9,Tidak,7.97,66.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0563,Perempuan,16,3.21,47.8,Ya,8.35,69.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0564,Laki-laki,40,3.18,49.2,Ya,11.66,96.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0565,Laki-laki,48,3.14,48.1,Ya,16.21,100.5,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0566,Laki-laki,35,3.33,50.9,Ya,12.38,89.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0567,Laki-laki,6,3.72,48.2,Ya,5.54,58.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0568,Laki-laki,36,3.03,49.1,Tidak,12.69,91.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0569,Laki-laki,59,2.97,49.1,Ya,17.34,113.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0570,Perempuan,37,3.16,48.2,Tidak,12.84,94.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0571,Laki-laki,30,3.75,49.1,Ya,11.36,85.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0572,Laki-laki,58,3.32,47.0,Ya,16.61,116.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0573,Laki-laki,23,3.35,50.4,Ya,9.34,78.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0574,Perempuan,54,2.71,51.1,Ya,17.82,110.2,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0575,Perempuan,57,2.37,45.1,Ya,14.45,106.5,Normal,Gizi Baik,Berat Badan Kurang
+BLT-0576,Perempuan,6,3.3,47.0,Ya,5.64,55.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0577,Laki-laki,31,3.46,47.5,Ya,10.24,87.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0578,Laki-laki,37,2.88,52.3,Ya,13.15,95.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0579,Perempuan,49,2.35,46.6,Tidak,12.41,93.6,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0580,Perempuan,42,3.26,47.8,Ya,12.18,97.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0581,Perempuan,48,2.7,50.0,Ya,16.8,104.2,Normal,Berisiko Gizi Lebih,Risiko Berat Badan Lebih
+BLT-0582,Perempuan,21,2.47,43.5,Tidak,7.41,65.3,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0583,Laki-laki,9,2.92,47.0,Ya,7.28,64.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0584,Laki-laki,50,3.08,47.5,Ya,16.85,104.2,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0585,Laki-laki,57,3.6,53.2,Ya,18.34,113.9,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0586,Laki-laki,32,3.4,47.0,Ya,10.06,86.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0587,Laki-laki,35,3.39,50.0,Tidak,13.45,92.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0588,Laki-laki,15,3.55,47.3,Ya,8.82,74.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0589,Laki-laki,2,3.06,49.2,Ya,4.82,49.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0590,Perempuan,15,2.82,50.2,Ya,8.87,67.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0591,Perempuan,51,3.31,48.4,Ya,16.43,103.7,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0592,Perempuan,8,3.32,49.1,Ya,5.86,61.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0593,Laki-laki,12,2.77,52.0,Ya,7.73,64.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0594,Laki-laki,56,3.24,48.4,Ya,16.68,105.7,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0595,Perempuan,46,4.11,51.9,Ya,14.23,100.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0596,Perempuan,55,2.6,49.0,Ya,17.44,110.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0597,Laki-laki,27,2.2,43.2,Tidak,8.48,72.8,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0598,Laki-laki,7,2.71,49.9,Tidak,5.23,64.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0599,Perempuan,54,2.6,43.0,Tidak,13.05,100.9,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0600,Laki-laki,41,2.89,44.7,Ya,11.0,88.6,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0601,Perempuan,6,3.35,49.1,Tidak,4.62,59.3,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0602,Laki-laki,59,3.21,48.6,Ya,17.35,110.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0603,Perempuan,57,3.34,48.7,Tidak,16.95,110.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0604,Perempuan,3,4.03,50.7,Ya,5.27,52.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0605,Laki-laki,1,3.39,50.0,Tidak,3.24,51.5,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0606,Perempuan,28,3.34,49.1,Ya,11.18,82.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0607,Perempuan,11,3.82,51.5,Ya,7.29,64.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0608,Laki-laki,50,2.87,48.0,Ya,15.85,107.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0609,Laki-laki,38,3.24,50.0,Ya,13.29,94.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0610,Perempuan,19,3.21,49.3,Ya,8.66,74.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0611,Laki-laki,59,2.59,47.7,Tidak,13.75,105.3,Stunted,Gizi Baik,Berat Badan Sangat Kurang
+BLT-0612,Perempuan,22,2.26,45.3,Tidak,7.21,71.3,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0613,Perempuan,32,2.89,49.9,Ya,10.25,86.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0614,Laki-laki,57,2.74,46.3,Tidak,15.11,107.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0615,Laki-laki,40,2.9,45.0,Ya,11.73,89.5,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0616,Perempuan,53,2.6,50.4,Ya,16.94,108.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0617,Laki-laki,40,3.03,49.2,Ya,14.72,94.5,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0618,Perempuan,23,3.17,51.1,Ya,10.27,79.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0619,Laki-laki,45,3.55,47.0,Ya,14.03,98.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0620,Laki-laki,7,2.65,46.6,Tidak,2.5,49.9,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0621,Laki-laki,7,3.18,48.3,Ya,4.35,63.5,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0622,Perempuan,16,4.0,47.0,Tidak,7.17,72.9,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0623,Laki-laki,9,2.5,47.6,Ya,6.1,64.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0624,Laki-laki,10,3.85,52.6,Ya,6.85,66.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0625,Laki-laki,49,2.9,51.1,Ya,16.53,102.3,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0626,Perempuan,15,3.51,48.6,Ya,7.67,68.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0627,Perempuan,3,2.58,43.9,Tidak,2.5,47.5,Stunted,Gizi Kurang,Berat Badan Normal
+BLT-0628,Perempuan,20,3.36,50.6,Ya,9.87,71.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0629,Laki-laki,25,2.02,44.9,Tidak,6.45,68.5,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0630,Perempuan,53,3.34,48.8,Ya,15.77,109.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0631,Perempuan,24,3.11,48.7,Ya,11.21,74.0,Stunted,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0632,Laki-laki,35,2.09,45.7,Tidak,8.61,82.1,Severely Stunted,Gizi Kurang,Berat Badan Sangat Kurang
+BLT-0633,Perempuan,39,3.18,49.2,Ya,13.55,94.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0634,Perempuan,43,3.15,48.5,Tidak,14.0,97.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0635,Perempuan,15,3.44,48.8,Ya,6.8,71.9,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0636,Laki-laki,33,2.61,51.8,Ya,13.24,86.8,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0637,Laki-laki,29,2.24,45.0,Tidak,7.19,77.7,Stunted,Gizi Kurang,Berat Badan Sangat Kurang
+BLT-0638,Laki-laki,19,3.21,47.8,Ya,7.18,72.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0639,Laki-laki,26,2.96,49.3,Ya,11.08,81.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0640,Perempuan,17,2.56,49.2,Ya,7.91,73.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0641,Laki-laki,32,2.27,44.4,Tidak,8.87,84.0,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0642,Perempuan,18,2.29,45.6,Tidak,7.01,63.9,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0643,Laki-laki,50,1.71,46.0,Tidak,13.4,97.1,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0644,Laki-laki,5,3.18,49.1,Ya,4.42,56.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0645,Perempuan,34,3.2,48.0,Ya,11.36,92.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0646,Perempuan,23,2.5,50.1,Ya,9.6,77.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0647,Perempuan,11,3.12,49.7,Ya,8.46,66.1,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0648,Laki-laki,39,2.9,48.0,Ya,10.64,84.4,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0649,Perempuan,58,3.22,50.7,Ya,16.97,112.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0650,Perempuan,57,2.56,46.2,Tidak,14.21,104.1,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0651,Perempuan,7,3.14,50.3,Ya,5.22,59.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0652,Perempuan,20,3.28,49.9,Ya,7.86,77.9,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0653,Laki-laki,24,4.16,50.3,Ya,11.16,81.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0654,Perempuan,31,3.42,50.6,Ya,11.43,85.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0655,Perempuan,24,2.67,43.8,Ya,7.64,75.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0656,Laki-laki,1,3.09,51.5,Ya,4.2,52.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0657,Laki-laki,37,3.06,51.7,Ya,11.68,92.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0658,Laki-laki,6,2.1,44.7,Tidak,2.5,50.3,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0659,Laki-laki,21,3.75,49.4,Ya,8.79,75.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0660,Perempuan,10,3.09,47.8,Ya,6.32,60.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0661,Laki-laki,30,3.34,49.5,Ya,12.86,88.5,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0662,Perempuan,12,2.33,46.2,Ya,4.79,56.8,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0663,Perempuan,29,2.37,47.4,Tidak,9.0,78.5,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0664,Laki-laki,54,2.94,48.8,Ya,16.99,111.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0665,Laki-laki,51,1.73,47.3,Tidak,12.73,94.4,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0666,Laki-laki,30,2.48,45.5,Tidak,8.31,76.4,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0667,Laki-laki,12,3.45,49.9,Ya,5.88,64.9,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0668,Laki-laki,49,2.77,49.7,Ya,15.44,104.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0669,Laki-laki,53,3.14,47.3,Ya,16.88,105.4,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0670,Perempuan,50,3.76,49.1,Tidak,15.07,106.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0671,Laki-laki,33,2.81,46.5,Tidak,9.86,76.8,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0672,Perempuan,12,2.06,43.0,Tidak,4.86,58.8,Stunted,Gizi Kurang,Berat Badan Normal
+BLT-0673,Laki-laki,3,2.56,47.5,Ya,5.09,52.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0674,Laki-laki,29,3.23,47.2,Ya,10.05,87.9,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0675,Laki-laki,41,3.21,51.2,Ya,12.97,97.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0676,Laki-laki,56,3.01,47.7,Ya,17.69,114.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0677,Laki-laki,37,2.5,47.7,Ya,13.29,94.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0678,Laki-laki,1,2.58,44.1,Ya,2.5,45.0,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0679,Perempuan,33,2.08,41.0,Ya,8.75,81.6,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0680,Laki-laki,47,2.51,47.0,Ya,14.43,104.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0681,Laki-laki,8,3.7,49.7,Ya,7.75,61.0,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0682,Laki-laki,33,3.2,50.7,Ya,11.63,83.4,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0683,Laki-laki,54,2.68,50.2,Ya,15.47,108.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0684,Laki-laki,44,3.21,50.6,Ya,15.32,99.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0685,Perempuan,12,3.09,49.2,Ya,7.39,67.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0686,Perempuan,25,3.09,48.3,Ya,10.78,81.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0687,Perempuan,59,2.96,48.5,Ya,16.86,110.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0688,Perempuan,8,2.67,47.4,Ya,5.93,61.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0689,Perempuan,54,2.44,45.0,Ya,14.14,95.6,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0690,Laki-laki,57,2.68,45.6,Ya,15.31,102.9,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0691,Perempuan,51,3.65,47.0,Ya,16.04,107.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0692,Laki-laki,5,2.5,49.3,Ya,6.04,58.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0693,Perempuan,31,2.09,42.3,Tidak,7.85,79.0,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0694,Perempuan,51,2.82,48.6,Ya,16.39,106.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0695,Perempuan,34,3.44,48.1,Tidak,12.07,87.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0696,Perempuan,22,3.19,49.8,Tidak,8.81,79.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0697,Laki-laki,3,2.94,49.1,Ya,4.42,54.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0698,Perempuan,47,2.33,46.2,Ya,11.79,94.4,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0699,Perempuan,36,2.73,49.7,Ya,13.89,94.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0700,Perempuan,18,2.91,49.9,Ya,7.54,73.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0701,Perempuan,11,3.21,51.2,Ya,6.35,63.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0702,Laki-laki,34,3.42,48.2,Ya,11.57,87.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0703,Perempuan,43,3.6,50.0,Ya,14.45,99.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0704,Perempuan,40,3.0,47.0,Tidak,14.4,92.9,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0705,Laki-laki,59,2.76,42.7,Tidak,15.46,108.1,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0706,Perempuan,33,3.32,47.7,Ya,12.66,87.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0707,Laki-laki,39,3.62,51.1,Ya,12.74,92.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0708,Perempuan,58,3.56,48.7,Ya,17.68,107.6,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0709,Laki-laki,25,2.42,44.7,Ya,7.0,70.9,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0710,Laki-laki,18,3.56,51.7,Ya,10.43,73.5,Normal,Gizi Baik,Risiko Berat Badan Lebih
+BLT-0711,Laki-laki,14,3.75,48.3,Tidak,6.51,70.5,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0712,Perempuan,27,2.13,41.3,Tidak,7.99,72.4,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0713,Laki-laki,21,2.42,44.0,Ya,6.6,71.0,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0714,Laki-laki,41,3.44,50.4,Ya,14.14,96.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0715,Laki-laki,28,3.66,47.7,Ya,10.26,84.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0716,Perempuan,32,3.11,49.4,Ya,11.05,85.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0717,Laki-laki,58,3.7,50.8,Ya,18.43,113.9,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0718,Laki-laki,4,2.96,49.5,Ya,5.15,57.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0719,Laki-laki,54,2.17,48.0,Tidak,13.46,102.0,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0720,Laki-laki,29,3.37,51.4,Ya,11.62,79.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0721,Laki-laki,44,3.05,48.8,Ya,13.81,102.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0722,Laki-laki,36,2.5,47.0,Tidak,12.74,93.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0723,Perempuan,46,2.89,47.4,Ya,14.9,102.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0724,Laki-laki,12,3.49,49.6,Ya,6.99,64.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0725,Perempuan,25,2.33,46.9,Tidak,6.74,73.0,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0726,Laki-laki,54,3.0,49.0,Ya,17.42,107.0,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0727,Perempuan,29,2.88,48.5,Ya,8.1,75.9,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0728,Laki-laki,31,3.09,49.3,Ya,11.9,87.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0729,Laki-laki,6,2.71,48.3,Ya,4.58,57.3,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0730,Perempuan,56,2.91,49.6,Ya,16.78,109.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0731,Perempuan,6,2.98,49.0,Ya,2.5,61.3,Normal,Gizi Buruk,Berat Badan Kurang
+BLT-0732,Perempuan,53,3.59,52.5,Ya,15.91,107.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0733,Laki-laki,36,3.46,49.0,Ya,12.8,92.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0734,Laki-laki,48,3.27,48.8,Ya,14.15,106.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0735,Laki-laki,36,2.99,47.0,Ya,12.91,90.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0736,Laki-laki,42,3.44,49.4,Tidak,13.59,94.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0737,Laki-laki,8,2.93,47.0,Ya,4.91,62.4,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0738,Perempuan,54,2.96,47.4,Ya,16.03,109.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0739,Laki-laki,14,3.14,47.0,Ya,7.64,66.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0740,Laki-laki,9,3.64,47.0,Ya,5.78,62.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0741,Perempuan,1,3.13,49.8,Ya,4.11,50.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0742,Laki-laki,26,3.47,48.2,Ya,11.4,84.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0743,Perempuan,18,2.88,47.2,Ya,7.88,71.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0744,Laki-laki,51,3.26,50.7,Ya,16.87,107.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0745,Laki-laki,58,3.42,47.0,Ya,17.3,115.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0746,Perempuan,56,3.11,51.4,Ya,15.77,111.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0747,Perempuan,33,2.68,47.0,Ya,10.62,87.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0748,Perempuan,50,3.26,48.8,Ya,17.0,107.6,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0749,Perempuan,21,3.02,47.6,Ya,9.49,80.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0750,Perempuan,33,2.8,47.6,Ya,12.67,91.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0751,Perempuan,16,3.06,47.8,Tidak,7.63,70.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0752,Laki-laki,9,3.03,47.8,Tidak,6.69,64.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0753,Perempuan,21,3.46,51.1,Ya,8.65,74.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0754,Laki-laki,9,3.27,51.5,Ya,6.28,61.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0755,Perempuan,34,3.07,50.4,Ya,12.29,91.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0756,Perempuan,49,3.5,50.1,Ya,14.62,108.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0757,Perempuan,28,2.9,45.1,Tidak,8.84,72.3,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0758,Perempuan,11,3.18,49.0,Ya,7.37,65.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0759,Perempuan,6,3.89,50.6,Ya,5.26,58.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0760,Laki-laki,4,2.36,47.5,Tidak,2.5,50.7,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0761,Laki-laki,47,3.66,50.9,Ya,15.73,105.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0762,Laki-laki,25,2.15,47.8,Ya,8.72,72.8,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0763,Laki-laki,56,3.03,49.4,Ya,16.12,112.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0764,Laki-laki,11,3.77,49.1,Ya,5.79,63.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0765,Laki-laki,16,3.03,49.3,Ya,8.61,69.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0766,Laki-laki,45,3.3,50.5,Ya,14.17,100.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0767,Perempuan,30,2.66,45.3,Ya,8.66,77.8,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0768,Perempuan,12,3.24,50.6,Ya,5.37,67.4,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0769,Perempuan,19,2.6,47.0,Tidak,5.99,67.4,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0770,Perempuan,32,3.16,52.3,Ya,9.83,90.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0771,Laki-laki,39,3.29,47.7,Ya,13.18,96.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0772,Laki-laki,35,1.75,42.1,Tidak,10.85,82.3,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0773,Laki-laki,45,4.07,48.0,Ya,15.31,101.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0774,Laki-laki,44,3.43,47.5,Ya,14.5,99.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0775,Perempuan,12,3.66,48.2,Ya,6.04,67.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0776,Perempuan,42,2.46,45.0,Tidak,10.55,86.5,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0777,Laki-laki,56,2.57,48.6,Ya,17.15,112.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0778,Laki-laki,33,2.5,48.6,Ya,10.9,90.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0779,Laki-laki,37,2.99,48.9,Ya,13.39,96.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0780,Laki-laki,39,1.76,41.9,Tidak,10.94,87.2,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0781,Laki-laki,44,3.16,49.6,Ya,14.79,97.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0782,Laki-laki,36,3.27,47.1,Tidak,11.73,92.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0783,Laki-laki,33,3.61,49.8,Tidak,12.37,90.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0784,Laki-laki,51,2.94,48.7,Tidak,15.39,103.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0785,Perempuan,11,2.86,44.0,Tidak,5.28,57.6,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0786,Laki-laki,19,3.2,51.0,Ya,8.71,74.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0787,Laki-laki,25,3.79,49.8,Ya,9.95,81.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0788,Laki-laki,32,1.92,46.6,Tidak,9.04,78.3,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0789,Perempuan,30,1.84,44.3,Tidak,8.15,77.7,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0790,Laki-laki,15,3.07,48.4,Ya,6.87,71.5,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0791,Perempuan,30,3.32,50.6,Ya,11.24,84.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0792,Laki-laki,30,3.47,49.7,Ya,10.92,83.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0793,Laki-laki,50,2.42,43.5,Tidak,13.0,100.4,Normal,Gizi Baik,Berat Badan Kurang
+BLT-0794,Laki-laki,24,3.39,48.7,Ya,10.35,78.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0795,Perempuan,18,3.86,47.0,Ya,8.8,76.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0796,Laki-laki,2,2.94,50.1,Ya,3.89,53.3,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0797,Laki-laki,27,3.03,50.7,Tidak,9.61,84.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0798,Laki-laki,26,2.52,45.4,Ya,7.54,71.5,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0799,Laki-laki,19,3.84,49.0,Ya,8.28,71.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0800,Perempuan,4,3.76,50.6,Ya,3.48,55.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0801,Perempuan,1,3.74,50.7,Ya,3.59,49.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0802,Perempuan,13,2.56,47.7,Ya,7.43,68.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0803,Perempuan,40,3.52,49.3,Ya,13.1,99.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0804,Perempuan,29,3.65,48.2,Ya,11.33,87.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0805,Laki-laki,35,2.91,48.7,Ya,12.45,93.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0806,Laki-laki,5,3.2,50.2,Ya,5.54,59.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0807,Perempuan,1,2.55,45.5,Tidak,2.5,45.0,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0808,Laki-laki,22,3.06,47.3,Ya,10.13,77.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0809,Perempuan,39,2.9,44.6,Ya,10.85,89.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0810,Perempuan,33,3.59,48.4,Ya,10.92,88.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0811,Laki-laki,37,3.07,49.6,Ya,13.78,92.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0812,Perempuan,40,2.65,45.6,Ya,11.44,89.7,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0813,Laki-laki,17,3.18,48.6,Ya,9.19,73.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0814,Laki-laki,8,2.26,46.9,Tidak,3.08,52.7,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0815,Laki-laki,33,3.76,49.1,Ya,12.78,86.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0816,Perempuan,39,1.69,42.6,Tidak,8.64,85.7,Severely Stunted,Gizi Kurang,Berat Badan Sangat Kurang
+BLT-0817,Perempuan,46,2.85,48.6,Ya,15.1,100.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0818,Perempuan,14,2.86,49.1,Ya,8.17,67.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0819,Perempuan,4,3.46,50.7,Ya,5.77,56.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0820,Laki-laki,19,3.6,48.1,Ya,8.4,73.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0821,Laki-laki,31,2.23,45.4,Tidak,9.25,81.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0822,Perempuan,59,3.42,50.9,Ya,17.76,111.7,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0823,Laki-laki,57,2.96,50.5,Ya,15.81,112.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0824,Laki-laki,32,3.48,49.8,Ya,12.21,90.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0825,Perempuan,21,2.74,44.7,Tidak,6.6,69.1,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0826,Perempuan,14,2.48,42.7,Ya,4.32,62.2,Stunted,Gizi Buruk,Berat Badan Kurang
+BLT-0827,Perempuan,23,3.22,51.1,Ya,10.56,79.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0828,Perempuan,17,3.42,48.9,Ya,8.39,74.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0829,Laki-laki,51,2.86,48.5,Ya,14.89,106.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0830,Laki-laki,36,3.27,50.6,Ya,12.43,95.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0831,Perempuan,47,3.32,47.7,Ya,15.68,104.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0832,Laki-laki,35,3.17,47.7,Ya,12.26,93.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0833,Laki-laki,26,2.94,49.1,Ya,9.37,80.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0834,Laki-laki,46,2.5,49.8,Ya,14.66,101.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0835,Laki-laki,6,3.19,48.3,Ya,5.47,62.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0836,Laki-laki,10,2.36,44.0,Tidak,2.5,57.0,Stunted,Gizi Buruk,Berat Badan Sangat Kurang
+BLT-0837,Laki-laki,7,3.79,50.1,Tidak,6.29,58.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0838,Perempuan,17,2.41,45.0,Ya,6.31,63.7,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0839,Laki-laki,48,2.99,49.6,Ya,15.42,102.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0840,Laki-laki,53,2.08,43.9,Ya,13.97,96.7,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0841,Perempuan,17,3.18,47.7,Tidak,7.45,73.2,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0842,Laki-laki,29,3.19,47.0,Tidak,11.44,83.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0843,Perempuan,35,2.4,47.6,Ya,9.27,84.0,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0844,Laki-laki,49,2.9,48.0,Tidak,11.46,95.4,Severely Stunted,Gizi Kurang,Berat Badan Sangat Kurang
+BLT-0845,Laki-laki,1,2.9,46.0,Ya,2.5,45.0,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0846,Perempuan,14,3.12,49.1,Ya,7.46,65.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0847,Laki-laki,10,2.65,45.3,Tidak,3.86,54.5,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0848,Perempuan,27,2.79,51.0,Ya,9.37,84.2,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0849,Laki-laki,16,2.5,48.2,Ya,7.94,72.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0850,Perempuan,51,3.6,51.5,Ya,14.7,108.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0851,Laki-laki,17,2.7,45.4,Ya,6.02,62.1,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0852,Laki-laki,51,2.27,45.6,Ya,12.3,102.2,Normal,Gizi Kurang,Berat Badan Kurang
+BLT-0853,Perempuan,12,3.52,49.5,Ya,6.91,68.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0854,Perempuan,23,2.02,44.1,Ya,6.39,69.1,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0855,Perempuan,28,2.36,46.2,Tidak,8.66,75.9,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0856,Perempuan,34,4.06,47.8,Ya,12.13,94.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0857,Laki-laki,14,3.25,49.9,Ya,8.71,69.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0858,Perempuan,28,3.38,51.2,Ya,11.37,84.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0859,Perempuan,55,2.98,47.0,Ya,16.07,110.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0860,Perempuan,30,2.26,45.6,Ya,8.94,77.7,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0861,Perempuan,42,3.38,47.0,Ya,14.27,95.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0862,Laki-laki,29,1.88,46.2,Ya,8.53,76.6,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0863,Perempuan,18,2.47,47.3,Ya,3.63,63.5,Severely Stunted,Gizi Buruk,Berat Badan Sangat Kurang
+BLT-0864,Laki-laki,36,3.24,50.9,Ya,12.91,93.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0865,Laki-laki,45,3.72,47.0,Ya,14.61,102.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0866,Perempuan,34,3.03,50.4,Ya,11.96,90.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0867,Laki-laki,24,3.04,48.4,Tidak,10.48,80.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0868,Laki-laki,17,3.51,51.2,Tidak,8.18,74.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0869,Perempuan,51,2.74,49.3,Ya,16.53,106.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0870,Laki-laki,31,3.46,48.5,Ya,11.63,89.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0871,Laki-laki,57,1.93,48.5,Ya,14.69,107.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0872,Perempuan,22,2.35,45.1,Ya,6.42,70.0,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0873,Laki-laki,45,2.93,47.5,Ya,13.2,99.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0874,Perempuan,8,3.27,47.8,Ya,5.43,63.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0875,Laki-laki,29,3.06,47.0,Ya,9.18,84.8,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0876,Laki-laki,6,3.98,50.0,Ya,5.48,58.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0877,Perempuan,40,2.25,44.2,Tidak,10.76,86.7,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0878,Perempuan,26,3.12,51.0,Tidak,10.12,78.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0879,Laki-laki,59,2.08,47.5,Tidak,14.13,102.9,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0880,Laki-laki,53,1.86,47.9,Tidak,11.27,98.9,Severely Stunted,Gizi Kurang,Berat Badan Sangat Kurang
+BLT-0881,Laki-laki,21,3.24,48.6,Ya,9.64,75.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0882,Perempuan,9,3.29,51.4,Ya,4.55,63.1,Normal,Gizi Buruk,Berat Badan Normal
+BLT-0883,Laki-laki,48,3.58,47.0,Ya,14.96,103.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0884,Laki-laki,11,2.61,46.4,Tidak,3.85,55.8,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0885,Laki-laki,56,3.28,48.3,Ya,16.72,109.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0886,Laki-laki,43,3.13,47.4,Ya,13.96,93.1,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0887,Laki-laki,28,3.44,48.8,Ya,11.81,82.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0888,Perempuan,44,3.83,48.2,Tidak,14.76,101.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0889,Laki-laki,29,2.89,48.7,Ya,11.4,84.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0890,Perempuan,47,3.77,49.6,Ya,15.9,100.9,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0891,Laki-laki,4,3.91,48.9,Ya,6.0,56.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0892,Laki-laki,22,2.5,50.1,Ya,9.61,81.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0893,Perempuan,55,2.78,50.6,Ya,16.84,110.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0894,Perempuan,19,2.96,50.1,Ya,9.74,77.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0895,Laki-laki,22,3.38,49.3,Ya,9.47,77.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0896,Laki-laki,7,2.89,47.1,Ya,6.05,57.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0897,Perempuan,17,3.23,49.6,Ya,7.83,71.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0898,Perempuan,45,3.2,47.7,Ya,14.08,103.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0899,Perempuan,6,3.36,50.1,Ya,4.74,61.1,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0900,Perempuan,12,2.56,44.9,Ya,4.96,58.6,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0901,Perempuan,56,3.84,48.2,Ya,15.79,108.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0902,Perempuan,42,3.0,52.0,Ya,13.8,101.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0903,Laki-laki,36,3.0,50.0,Ya,11.75,93.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0904,Laki-laki,8,3.55,47.0,Ya,5.98,58.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0905,Perempuan,20,2.58,49.0,Ya,9.5,73.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0906,Perempuan,35,3.05,49.2,Ya,12.3,89.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0907,Laki-laki,51,3.17,50.7,Tidak,16.4,109.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0908,Laki-laki,31,2.68,49.8,Ya,12.1,84.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0909,Laki-laki,5,3.38,49.8,Ya,5.51,54.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0910,Laki-laki,58,3.64,52.7,Ya,17.03,111.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0911,Laki-laki,29,3.27,47.0,Ya,12.47,83.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0912,Perempuan,44,2.9,44.2,Tidak,12.07,89.8,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0913,Laki-laki,37,3.25,50.1,Ya,13.01,91.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0914,Laki-laki,2,2.96,49.7,Ya,5.27,51.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0915,Perempuan,5,3.58,49.4,Ya,5.44,55.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0916,Perempuan,24,2.91,51.6,Ya,10.83,78.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0917,Perempuan,50,2.96,47.0,Tidak,17.23,102.7,Normal,Gizi Lebih,Risiko Berat Badan Lebih
+BLT-0918,Perempuan,21,3.05,54.0,Ya,8.26,73.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0919,Laki-laki,56,3.12,47.0,Ya,17.55,109.3,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0920,Laki-laki,37,3.18,47.0,Tidak,13.66,88.0,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0921,Laki-laki,58,3.27,49.8,Ya,18.06,113.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0922,Laki-laki,26,2.59,43.9,Tidak,7.48,73.4,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0923,Perempuan,27,3.6,47.8,Ya,10.71,81.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0924,Perempuan,44,2.27,42.7,Ya,12.38,96.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0925,Laki-laki,5,3.05,48.4,Ya,6.27,55.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0926,Laki-laki,56,3.01,49.0,Ya,16.98,112.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0927,Laki-laki,59,3.57,49.0,Tidak,18.03,116.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0928,Laki-laki,10,3.76,47.1,Ya,7.09,62.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0929,Perempuan,1,3.57,47.0,Ya,4.3,53.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0930,Laki-laki,21,3.79,50.3,Ya,9.15,74.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0931,Laki-laki,38,3.97,49.6,Ya,12.78,95.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0932,Laki-laki,43,3.23,47.0,Ya,14.23,101.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0933,Laki-laki,27,3.39,49.2,Ya,10.39,83.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0934,Laki-laki,31,2.59,46.5,Tidak,7.88,78.0,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0935,Perempuan,35,3.13,47.9,Ya,12.74,93.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0936,Laki-laki,46,3.42,49.9,Ya,15.51,99.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0937,Laki-laki,23,3.38,49.2,Tidak,9.38,80.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0938,Laki-laki,42,1.86,42.7,Tidak,12.45,86.2,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0939,Laki-laki,10,2.48,45.0,Tidak,4.62,56.5,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0940,Perempuan,48,3.64,47.7,Ya,15.4,104.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0941,Perempuan,14,2.89,47.0,Ya,7.3,65.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0942,Laki-laki,34,3.23,50.8,Ya,13.19,92.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0943,Laki-laki,11,2.66,44.1,Tidak,3.16,54.9,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0944,Perempuan,54,2.94,48.2,Ya,16.86,107.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0945,Perempuan,40,3.45,48.0,Ya,13.02,95.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0946,Perempuan,4,3.34,49.6,Ya,3.65,56.0,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0947,Laki-laki,35,3.06,50.4,Ya,11.45,91.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0948,Perempuan,16,3.51,50.2,Ya,7.43,70.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0949,Laki-laki,52,2.77,47.0,Ya,16.21,105.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0950,Laki-laki,11,4.1,47.7,Ya,6.26,63.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0951,Perempuan,35,2.6,52.5,Ya,11.9,89.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0952,Perempuan,9,3.45,47.5,Ya,6.77,59.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0953,Perempuan,10,2.2,47.6,Ya,3.81,55.1,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0954,Perempuan,53,2.5,48.2,Ya,18.03,109.0,Normal,Berisiko Gizi Lebih,Risiko Berat Badan Lebih
+BLT-0955,Laki-laki,10,3.77,49.9,Ya,6.05,62.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0956,Laki-laki,46,3.38,48.4,Ya,14.75,103.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0957,Laki-laki,45,2.28,45.0,Ya,12.02,93.2,Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0958,Perempuan,49,3.56,51.4,Ya,13.89,101.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0959,Laki-laki,56,3.17,47.5,Ya,16.19,112.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0960,Perempuan,40,3.15,47.0,Ya,13.93,95.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0961,Perempuan,9,3.42,48.9,Ya,6.29,62.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0962,Perempuan,34,2.72,44.5,Tidak,9.76,79.0,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0963,Perempuan,21,3.01,49.1,Ya,10.22,78.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0964,Laki-laki,38,2.24,46.8,Tidak,10.74,84.6,Severely Stunted,Gizi Baik,Berat Badan Normal
+BLT-0965,Laki-laki,7,2.95,47.9,Ya,3.9,56.6,Normal,Gizi Kurang,Berat Badan Normal
+BLT-0966,Laki-laki,23,2.62,47.5,Ya,9.05,76.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0967,Perempuan,59,2.92,49.9,Ya,16.25,113.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0968,Perempuan,36,2.94,48.1,Ya,12.62,94.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0969,Laki-laki,42,2.29,45.8,Tidak,10.57,87.4,Severely Stunted,Gizi Baik,Berat Badan Kurang
+BLT-0970,Laki-laki,41,2.87,48.3,Tidak,13.72,97.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0971,Perempuan,27,3.53,47.5,Ya,10.53,85.3,Normal,Gizi Baik,Berat Badan Normal
+BLT-0972,Perempuan,56,3.42,48.7,Tidak,17.55,107.2,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0973,Laki-laki,9,3.02,49.1,Ya,6.88,61.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0974,Laki-laki,1,3.49,47.8,Ya,3.84,49.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0975,Laki-laki,37,2.73,48.3,Ya,12.66,92.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0976,Laki-laki,49,2.8,49.4,Ya,16.74,103.1,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0977,Perempuan,2,3.13,47.8,Tidak,4.8,51.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0978,Perempuan,44,3.23,51.5,Ya,14.54,101.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0979,Laki-laki,45,2.98,47.8,Ya,15.45,101.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0980,Perempuan,28,3.3,47.4,Ya,11.11,82.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0981,Laki-laki,30,2.9,46.8,Tidak,7.72,80.1,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0982,Laki-laki,55,3.31,51.8,Ya,17.79,109.4,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0983,Perempuan,53,3.19,48.0,Ya,16.79,111.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0984,Laki-laki,35,2.9,45.1,Ya,9.13,82.9,Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0985,Laki-laki,54,3.24,52.4,Tidak,15.67,108.7,Normal,Gizi Baik,Berat Badan Normal
+BLT-0986,Perempuan,58,2.76,49.7,Ya,18.25,111.8,Normal,Berisiko Gizi Lebih,Berat Badan Normal
+BLT-0987,Laki-laki,24,2.1,48.5,Tidak,6.22,70.9,Severely Stunted,Gizi Kurang,Berat Badan Kurang
+BLT-0988,Perempuan,2,2.02,46.6,Tidak,2.5,45.0,Stunted,Gizi Baik,Berat Badan Normal
+BLT-0989,Perempuan,41,2.86,49.7,Tidak,13.03,97.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-0990,Perempuan,55,3.39,47.6,Tidak,15.43,107.5,Normal,Gizi Baik,Berat Badan Normal
+BLT-0991,Laki-laki,15,2.61,49.8,Ya,7.29,68.1,Normal,Gizi Baik,Berat Badan Normal
+BLT-0992,Laki-laki,18,3.52,47.4,Ya,9.21,73.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0993,Perempuan,26,3.65,47.8,Ya,10.92,85.4,Normal,Gizi Baik,Berat Badan Normal
+BLT-0994,Perempuan,19,3.3,48.6,Tidak,7.85,72.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0995,Laki-laki,13,3.36,49.2,Ya,7.62,68.2,Normal,Gizi Baik,Berat Badan Normal
+BLT-0996,Laki-laki,5,2.86,48.1,Tidak,4.78,57.9,Normal,Gizi Baik,Berat Badan Normal
+BLT-0997,Perempuan,16,3.25,47.4,Ya,7.29,68.8,Normal,Gizi Baik,Berat Badan Normal
+BLT-0998,Perempuan,9,3.38,47.4,Ya,6.41,63.0,Normal,Gizi Baik,Berat Badan Normal
+BLT-0999,Laki-laki,20,3.25,47.8,Ya,8.17,75.6,Normal,Gizi Baik,Berat Badan Normal
+BLT-1000,Laki-laki,55,2.16,46.8,Tidak,14.27,102.9,Stunted,Gizi Baik,Berat Badan Normal
